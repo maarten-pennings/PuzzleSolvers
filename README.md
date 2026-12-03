@@ -4,6 +4,13 @@ I sometime stumble on a puzzle that intrigues me enough to write a solver for it
 Here is my small collection.
 
 
+## FrogSwap (2026-12)
+
+Reverse the order of a row of frogs.
+
+[Solver](frogswap)
+
+
 ## Futoshiki (2026-01)
 
 Complete a latin square with some extra greater-than constraints.
